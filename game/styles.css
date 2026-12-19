@@ -1,0 +1,64 @@
+/* Emerald Canyon Courier — page frame around the 1280x720 game canvas. */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: radial-gradient(120% 120% at 50% 0%, #1d3a5f 0%, #0b1626 62%, #060d18 100%);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #eaf4ff;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px;
+}
+
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(140, 200, 255, 0.25),
+    0 0 90px rgba(255, 181, 46, 0.12);
+  background: #2e6fd8;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* Screenshot scenes fill the frame exactly, edge to edge. */
+body.shot-mode #stage {
+  padding: 0;
+  gap: 0;
+}
+
+body.shot-mode #game {
+  width: 100vw;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+body.shot-mode #fallback {
+  display: none;
+}
+
+#fallback {
+  max-width: 860px;
+  margin: 0;
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.55;
+  color: rgba(234, 244, 255, 0.72);
+}

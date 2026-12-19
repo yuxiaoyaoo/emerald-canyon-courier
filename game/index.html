@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emerald Canyon Courier — a little mail-plane flight game</title>
+<meta name="description" content="Thread nine glowing rings down a river canyon, drop a parcel over the village, and land on the home strip as night falls. Keyboard and mouse, no downloads.">
+<link rel="stylesheet" href="./styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23ffb52e' stroke-width='7'/%3E%3Cpath d='M8 38 L56 26 L40 44 L32 38 Z' fill='%23d94f4f'/%3E%3C/svg%3E">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Emerald Canyon Courier flight game canvas"></canvas>
+  <p id="fallback">Emerald Canyon Courier needs a desktop browser with JavaScript and Canvas.
+  Fly with the arrow keys or WASD, work the throttle with Shift and Ctrl,
+  drop the parcel with Space, and switch to the cockpit with C.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
